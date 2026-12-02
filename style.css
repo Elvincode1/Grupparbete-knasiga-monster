@@ -1,0 +1,18 @@
+.cirkel {
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border-radius: 50%;
+}
+
+.oval {
+    width: 500px;
+    height: 150px;
+    background-color: aqua;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.liten {
+    font-size: 11px;
+}
