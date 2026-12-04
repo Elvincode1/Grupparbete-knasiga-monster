@@ -18,8 +18,6 @@
 }
 
 #popup {
-    position: absolute;
-    top: 30px;
-    left: 0;
+    position: center;
     margin: 0 auto;
 }
