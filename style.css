@@ -23,7 +23,6 @@
 }
 
 
-
 * {
     box-sizing: border-box;
 }
@@ -213,3 +212,97 @@ img {
     border-radius: 25px;
 }
 
+img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 25px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+.kontakt-sida {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px #00000015;
+}
+
+.kontakt-sida h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+
+.kontakt-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+
+.kontakt-del {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.kontakt-del h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.kontakt-del p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.kontakt-del small {
+    font-size: 11px;
+}
+
+
+.ikon {
+    min-width: 45px;
+    height: 45px;
+    background-color: #eeeeF2;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.vagbeskrivning {
+    margin-top: 35px;
+}
+
+.vagbeskrivning h2 {
+    font-size: 25px;
+}
+
+.vagbeskrivning p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@keyframes skaka {
+    0% { transform: translateX(0) rotate(0deg); }
+    25% { transform: translateX(-10px) rotate(-5deg); }
+    50% { transform: translateX(10px) rotate(5deg); }
+    75% { transform: translateX(-10px) rotate(-5deg); }
+    100% { transform: translateX(0) rotate(0deg); }
+}
+
+.skaka-hover {
+    width: 300px;
+    display: block;
+    margin: 0 auto;
+    animation: skaka 0.5s infinite;
+}
