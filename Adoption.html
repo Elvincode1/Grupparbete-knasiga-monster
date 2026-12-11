@@ -1,33 +1,286 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="sv">
 
-    <head>
-        <meta charset="utf-8"> 
-        <title>Adoption</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Adoption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <body>
-        
-        <header> 
-            <nav>
-                <ul>
-                    <li><a href="index-grupparbete.html">Hem</a></li>
-                    <li><a href="Adoption.html">Adoptera</a></li>
-                    <li><a href="Kontakt.html">Kontakt</a></li>
-                </ul>
-            </nav>
-        </header>
+<body>
 
-        <button popovertarget="popup">Adoptera</button>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index-grupparbete.html">Hem</a></li>
+                <li><a href="Adoption.html">Adoptera</a></li>
+                <li><a href="Kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<div id="popup" popover>
-    Detta är en popup
+    <main class="adoption">
 
-    <button popovertarget="popup"
-            popovertargetaction="hide">
-        Stäng
-    </button>
-</div>
+        <h1>Adoptering – välj rätt barn!</h1>
 
-    </body>
+        <p class="undertitel">
+            Fyra unika monster söker ett nytt hem.
+            Vågar du ta hand om dem?
+        </p>
+
+        <section class="monster-grid">
+
+            <article class="monster-container">
+
+                <div class="monster-kort fizzlewump">
+
+                    <img src="bilder/fizzlewump.png"
+                         alt="Fizzlewump"
+                         class="monster-bild">
+
+                    <div class="monster-info">
+                        <h2>Fizzlewump</h2>
+                        <h3>Den känsliga</h3>
+                        <p>Nimbus lugubris</p>
+                    </div>
+
+                    <div class="problem">
+                        <strong>Problem & krav</strong>
+                        <p>Rädd för höga ljud.</p>
+                        <p>Äter regnbågssockervadd.</p>
+                        <p>Kräver 8 timmars kramar.</p>
+                    </div>
+
+                </div>
+
+                <button class="adoptera-knapp" popovertarget="popup1">
+                    Adoptera Fizzlewump
+                </button>
+
+            </article>
+
+
+            <article class="monster-container">
+
+                <div class="monster-kort grokk">
+
+                    <img src="bilder/grokk.png"
+                         alt="Grokk"
+                         class="monster-bild">
+
+                    <div class="monster-info">
+                        <h2>Grokk</h2>
+                        <h3>Den vresiga</h3>
+                        <p>Crankus saltans</p>
+                    </div>
+
+                    <div class="problem">
+                        <strong>Problem & krav</strong>
+                        <p>Klagar på vädret.</p>
+                        <p>Samlar tröjludd.</p>
+                        <p>Måste ha en gungstol.</p>
+                    </div>
+
+                </div>
+
+                <button class="adoptera-knapp" popovertarget="popup2">
+                    Adoptera Grokk
+                </button>
+
+            </article>
+
+
+            <article class="monster-container">
+
+                <div class="monster-kort penelope">
+
+                    <img src="bilder/penelope.png"
+                         alt="Puffball Penelope"
+                         class="monster-bild">
+
+                    <div class="monster-info">
+                        <h2>Puffball Penelope</h2>
+                        <h3>Den fjuniga</h3>
+                        <p>Fluffus maximus</p>
+                    </div>
+
+                    <div class="problem">
+                        <strong>Problem & krav</strong>
+                        <p>Lyser upp av dåliga skämt.</p>
+                        <p>Äter gamla strumpor.</p>
+                        <p>Behöver ett eget badkar.</p>
+                    </div>
+
+                </div>
+
+                <button class="adoptera-knapp" popovertarget="popup3">
+                    Adoptera Penelope
+                </button>
+
+            </article>
+
+
+            <article class="monster-container">
+
+                <div class="monster-kort blobbert">
+
+                    <img src="bilder/blobbert.png"
+                         alt="Blobbert"
+                         class="monster-bild">
+
+                    <div class="monster-info">
+                        <h2>Blobbert</h2>
+                        <h3>Den oorganiserade</h3>
+                        <p>Glitterus amnesiacus</p>
+                    </div>
+
+                    <div class="problem">
+                        <strong>Problem & krav</strong>
+                        <p>Rädd för fasta former.</p>
+                        <p>Äter metallföremål.</p>
+                        <p>Behöver en minneslina.</p>
+                    </div>
+
+                </div>
+
+                <button class="adoptera-knapp" popovertarget="popup4">
+                    Adoptera Blobbert
+                </button>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <div id="popup1" popover>
+
+        <h2>Brev till framtida föräldrar</h2>
+        <p>Är du redo att ta hand om Fizzlewump?</p>
+
+        <form onsubmit="skickaAnsokan(event, 'Fizzlewump')">
+
+            <label>Har du tillgång till 8 timmars kramtid?</label>
+            <input type="checkbox">
+
+            <label>Vilken är din favoritfobi?</label>
+            <input type="text" required>
+
+            <label>Om du var en ost, vilken skulle du vara?</label>
+            <input type="text" required>
+
+            <button type="submit">Skicka ansökan</button>
+
+        </form>
+
+        <button popovertarget="popup1" popovertargetaction="hide">
+            Stäng
+        </button>
+
+    </div>
+
+
+    <div id="popup2" popover>
+
+        <h2>Brev till framtida föräldrar</h2>
+        <p>Är du redo att ta hand om Grokk?</p>
+
+        <form onsubmit="skickaAnsokan(event, 'Grokk')">
+
+            <label>Har du en egen gungstol?</label>
+            <input type="checkbox">
+
+            <label>Vad tycker du om vädret?</label>
+            <input type="text" required>
+
+            <label>Vilken ost skulle du vara?</label>
+            <input type="text" required>
+
+            <button type="submit">Skicka ansökan</button>
+
+        </form>
+
+        <button popovertarget="popup2" popovertargetaction="hide">
+            Stäng
+        </button>
+
+    </div>
+
+
+    <div id="popup3" popover>
+
+        <h2>Brev till framtida föräldrar</h2>
+        <p>Är du redo att ta hand om Penelope?</p>
+
+        <form onsubmit="skickaAnsokan(event, 'Penelope')">
+
+            <label>Har du ett litet badkar?</label>
+            <input type="checkbox">
+
+            <label>Vilket är ditt sämsta skämt?</label>
+            <input type="text" required>
+
+            <label>Vilken ost skulle du vara?</label>
+            <input type="text" required>
+
+            <button type="submit">Skicka ansökan</button>
+
+        </form>
+
+        <button popovertarget="popup3" popovertargetaction="hide">
+            Stäng
+        </button>
+
+    </div>
+
+
+    <div id="popup4" popover>
+
+        <h2>Brev till framtida föräldrar</h2>
+        <p>Är du redo att ta hand om Blobbert?</p>
+
+        <form onsubmit="skickaAnsokan(event, 'Blobbert')">
+
+            <label>Kan du ta hand om hans minneslina?</label>
+            <input type="checkbox">
+
+            <label>Vad är det konstigaste du äger?</label>
+            <input type="text" required>
+
+            <label>Vilken ost skulle du vara?</label>
+            <input type="text" required>
+
+            <button type="submit">Skicka ansökan</button>
+
+        </form>
+
+        <button popovertarget="popup4" popovertargetaction="hide">
+            Stäng
+        </button>
+
+    </div>
+
+
+    <script>
+
+        function skickaAnsokan(event, monster) {
+
+            event.preventDefault();
+
+            document.getElementById("popup1").hidePopover();
+            document.getElementById("popup2").hidePopover();
+            document.getElementById("popup3").hidePopover();
+            document.getElementById("popup4").hidePopover();
+
+            alert("Grattis! Du är godkänd. " +
+                monster + " är nu på väg till dig!");
+
+        }
+
+    </script>
+
+</body>
+</html>

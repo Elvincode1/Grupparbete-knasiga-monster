@@ -304,5 +304,213 @@ img {
     width: 300px;
     display: block;
     margin: 0 auto;
-    animation: skaka 0.5s infinite;
+    animation: skaka 1s infinite;
+}
+
+
+/* Adoption */
+
+.adoption {
+    text-align: center;
+    padding: 40px;
+}
+
+.adoption h1 {
+    font-size: 36px;
+    color: #34495e;
+}
+
+.undertitel {
+    margin-bottom: 40px;
+    color: #607d8b;
+}
+
+.monster-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.monster-kort {
+    min-height: 190px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    box-shadow: 0 5px 15px #00000018;
+}
+
+.monster-info {
+    flex: 1;
+}
+
+.monster-info h2 {
+    font-size: 25px;
+}
+
+.problem {
+    background: white;
+    border-radius: 50%;
+    width: 145px;
+    min-height: 145px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.problem p {
+    margin: 4px;
+}
+
+.adoptera-knapp {
+    background: #ffffff;
+    border: none;
+    border-radius: 40px;
+    padding: 14px 25px;
+    margin: -5px auto 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px #00000018;
+}
+
+.adoptera-knapp:hover {
+    transform: scale(1.05);
+}
+
+/* Monstrens egna färger */
+
+.fizzlewump {
+    background: #8DE5F5;
+}
+
+.grokk {
+    background: #DDA0DD;
+}
+
+.penelope {
+    background: #B5F28C;
+}
+
+.blobbert {
+    background: #FFA45B;
+}
+
+/* Popup */
+
+[popover] {
+    border: none;
+    border-radius: 30px;
+    padding: 30px;
+    width: 350px;
+    max-width: calc(100% - 60px);
+    box-shadow: 0 10px 40px #00000030;
+}
+
+[popover]::backdrop {
+    background: #00000066;
+}
+
+[popover] h2 {
+    color: #34495e;
+}
+
+[popover] label {
+    display: block;
+    margin: 15px 0;
+}
+
+[popover] input[type="text"] {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    margin-top: 5px;
+}
+
+[popover] button {
+    background: #8DE5F5;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .monster-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .monster-kort {
+        border-radius: 40px;
+        flex-direction: column;
+    }
+
+    .problem {
+        border-radius: 25px;
+        width: 80%;
+    }
+}
+
+.adoptera-knapp {
+    background-color: white;
+    color: #34495e;
+    border: none;
+    border-radius: 50px;
+    padding: 22px 55px;
+    margin-top: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 15px #00000020;
+    transition: 0.2s;
+}
+
+.adoptera-knapp:hover {
+    background-color: #BDEBFF;
+    transform: scale(1.08);
+}
+
+.monster-kort {
+    width: 100%;
+    min-height: 230px;
+    padding: 20px;
+    border-radius: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+    box-shadow: 0 7px 18px #00000015;
+}
+
+.monster-bild {
+    width: 150px;
+    height: 170px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.monster-info {
+    flex: 1;
+    font-family: 'Patrick Hand', cursive;
+}
+
+.problem {
+    background-color: white;
+    border-radius: 50%;
+    width: 155px;
+    min-width: 155px;
+    min-height: 155px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 12px;
 }
