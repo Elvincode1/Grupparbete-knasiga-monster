@@ -1,3 +1,7 @@
+body {
+    background: #7FDBF4;
+}
+
 .cirkel {
     width: 200px;
     height: 200px;
@@ -306,3 +310,4 @@ img {
     margin: 0 auto;
     animation: skaka 0.5s infinite;
 }
+
