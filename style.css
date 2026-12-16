@@ -309,8 +309,6 @@ img {
 }
 
 
-/* Adoption */
-
 .adoption {
     text-align: center;
     padding: 40px;
@@ -384,7 +382,6 @@ img {
     transform: scale(1.05);
 }
 
-/* Monstrens egna färger */
 
 .fizzlewump {
     background: #8DE5F5;
@@ -402,7 +399,6 @@ img {
     background: #FFA45B;
 }
 
-/* Popup */
 
 [popover] {
     border: none;
@@ -444,21 +440,6 @@ img {
     cursor: pointer;
 }
 
-@media (max-width: 700px) {
-    .monster-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .monster-kort {
-        border-radius: 40px;
-        flex-direction: column;
-    }
-
-    .problem {
-        border-radius: 25px;
-        width: 80%;
-    }
-}
 
 .adoptera-knapp {
     background-color: white;
@@ -514,4 +495,110 @@ img {
     flex-direction: column;
     justify-content: center;
     font-size: 12px;
+}
+
+
+
+
+:root {
+    --yta: #F4F2ED;
+    --ljusbla: #D8E8EB;
+    --bla-kant: #C8DDE1;
+}
+
+
+body {
+    background: linear-gradient(135deg, #E7F0F2, #F4EEE7);
+}
+
+
+main,
+.kontakt,
+.kontakt-sida,
+.faktaruta {
+    background-color: var(--yta);
+}
+
+
+nav li:nth-child(1) a,
+.oval,
+.cirkel,
+.fizzlewump {
+    background-color: var(--ljusbla);
+}
+
+
+.kontakt {
+    border-color: var(--bla-kant);
+}
+
+
+.problem,
+.adoptera-knapp,
+[popover] {
+    background-color: #FAF8F3;
+}
+
+
+.liten {
+    background-color: #F4F2EDA8;
+}
+
+
+.adoptera-knapp:hover {
+    background-color: #C8DDE1;
+}
+
+[popover] button {
+    background-color: var(--ljusbla);
+}
+
+
+
+
+body {
+    background: linear-gradient(
+        135deg,
+        #98d0d0,
+        #98d0d0,
+        #98d0d0
+    );
+}
+
+
+main {
+    background: transparent;
+}
+
+
+.kontakt,
+.kontakt-sida,
+.faktaruta {
+    background: rgba(255, 255, 255, 0.35);
+    border: none;
+    box-shadow: 0 8px 30px rgba(80, 100, 110, 0.04);
+}
+
+
+.oval,
+.cirkel {
+    background-color: #dcebed;
+    box-shadow: 0 8px 25px rgba(80, 120, 130, 0.08);
+}
+
+
+.monsterkort {
+    border: none;
+}
+
+
+nav a {
+    box-shadow: 0 5px 18px rgba(80, 100, 110, 0.08);
+}
+
+
+.problem,
+.adoptera-knapp {
+    background-color: rgba(255, 255, 255, 0.55);
+    box-shadow: 0 5px 20px rgba(80, 100, 110, 0.06);
 }
